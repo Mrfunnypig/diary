@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "type": "press-publish-status",
+  "jobId": "pubjob_As6L0lEd8AJgs3oD21uRuhDt",
+  "requestId": "0FQJKX-vVZiWedpX-LBpyg",
+  "repository": {
+    "owner": "Mrfunnypig",
+    "name": "diary",
+    "branch": "main"
+  },
+  "contentRoot": "wwwroot",
+  "expectedHeadOid": "dae5217dfefb0196dcf0547ba36ae9f6927cb93a",
+  "fileCount": 7,
+  "additionCount": 7,
+  "deletionCount": 0,
+  "writtenAt": 1780552820
+}

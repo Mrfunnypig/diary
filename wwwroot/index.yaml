@@ -1,8 +1,71 @@
 # yaml-language-server: $schema=../assets/schema/index.json
 
+hello:
+  en:
+    - location: post/hello/v1.0.0/main_en.md
+      title: hello
+      date: 2026-06-04
+      readTime: 1
+      protected: false
+      versionLabel: v1.0.0
+      draft: true
+  chs:
+    - location: post/hello/v1.0.0/main_chs.md
+      title: hello
+      date: 2026-06-04
+      excerpt: "xie dwiudhwudiw nihao"
+      readTime: 1
+      protected: false
+      versionLabel: v1.0.0
+      draft: true
 helloYap:
-  en: post/hello-yap/en.md
-  chs: post/hello-yap/chs.md
-  cht-tw: post/hello-yap/cht-tw.md
-  cht-hk: post/hello-yap/cht-hk.md
-  ja: post/hello-yap/ja.md
+  en:
+    location: post/hello-yap/en.md
+    title: "Hello, YAP"
+    date: 2026-05-07
+    tags:
+      - YAP
+      - Press
+    excerpt: "YAP is a tiny Press starter kit for writing a site from Markdown and publishing it without a build step."
+    readTime: 1
+    protected: false
+  chs:
+    location: post/hello-yap/chs.md
+    title: "你好，YAP"
+    date: 2026-05-07
+    tags:
+      - YAP
+      - Press
+    excerpt: "YAP 是一个很小的 Press starter kit，可以用 Markdown 写站点，不需要构建步骤就能发布。"
+    readTime: 1
+    protected: false
+  cht-tw:
+    - location: post/hello-yap/cht-tw.md
+      title: "你好，YAP"
+      date: 2026-05-07
+      tags:
+        - YAP
+        - Press
+      excerpt: "YAP 是一個很小的 Press starter kit，可以用 Markdown 寫站點，不需要建置步驟就能發布。"
+      readTime: 1
+      protected: false
+  cht-hk:
+    location: post/hello-yap/cht-hk.md
+    title: "你好，YAP"
+    date: 2026-05-07
+    tags:
+      - YAP
+      - Press
+    excerpt: "YAP 係一個好細嘅 Press starter kit，可以用 Markdown 寫網站，唔需要建置步驟就可以發佈。"
+    readTime: 1
+    protected: false
+  ja:
+    location: post/hello-yap/ja.md
+    title: "こんにちは、YAP"
+    date: 2026-05-07
+    tags:
+      - YAP
+      - Press
+    excerpt: "YAP は、Markdown でサイトを書き、ビルドなしで公開するための小さな Press starter kit です。"
+    readTime: 1
+    protected: false
